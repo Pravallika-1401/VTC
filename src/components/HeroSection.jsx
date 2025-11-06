@@ -93,7 +93,7 @@ export default function HeroSection() {
 
             {/* Text */}
             <div className="absolute inset-0 flex flex-col items-center justify-end pb-16 text-center px-6">
-              <h2 className="slide-title text-3xl md:text-5xl font-bold text-white drop-shadow-xl">
+              <h2 className="slide-title text-3xl md:text-5xl font-bold text-blue drop-shadow-xl">
                 {slide.title}
               </h2>
               <p className="slide-sub text-lg md:text-2xl text-[#bba14f] font-medium drop-shadow-md mt-2">
