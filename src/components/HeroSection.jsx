@@ -56,7 +56,7 @@ export default function HeroSection() {
     fade: true,
     slidesToShow: 1,
     arrows: false,
-    dots: true,
+    dots: false,
     pauseOnHover: false,
     beforeChange: (current, next) => {
       gsap.fromTo(
@@ -75,7 +75,7 @@ export default function HeroSection() {
   return (
     <section
       ref={sectionRef}
-      className="relative w-full h-[80vh] md:h-[92vh] overflow-hidden"
+      className="relative w-full h-[80vh] md:h-[92vh] overflow-hidden pt-[128px] md:pt-0"
     >
       <Slider {...settings}>
         {slides.map((slide, index) => (
@@ -92,7 +92,8 @@ export default function HeroSection() {
             </div>
 
             {/* Text */}
-            <div className="absolute inset-0 flex flex-col items-center justify-end pb-16 text-center px-6">
+           <div className="absolute inset-0 flex flex-col items-center justify-end pb-3 md:pb-28 text-center px-6">
+
               <h2 className="slide-title text-3xl md:text-5xl font-bold text-blue drop-shadow-xl">
                 {slide.title}
               </h2>
